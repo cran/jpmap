@@ -1,0 +1,45 @@
+jpmap copyright and data notices
+
+Package code, documentation, examples, and package-specific generated assets:
+Copyright (C) 2026 Yusaku Horiuchi.
+License: MIT + file LICENSE.
+
+inst/extdata/jpmap_disputed_territories.gpkg
+
+This GeoPackage contains cartographic island/reef shapes for areas discussed in
+Japan territorial-dispute references. The shapes are not authoritative legal
+boundary polygons.
+
+Northern Territories and Senkaku Islands shapes are derived from Natural Earth
+1:10m land polygons:
+https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/
+
+Okinotorishima and Takeshima / Liancourt Rocks shapes are derived from
+OpenStreetMap geometry obtained through the Overpass API.
+
+OpenStreetMap copyright and license page:
+https://www.openstreetmap.org/copyright
+
+Contains information from OpenStreetMap, which is made available under the Open
+Database License (ODbL). See:
+https://opendatacommons.org/licenses/odbl/1-0/
+
+
+Bundled sample tabular data
+---------------------------
+
+data/jp_prefecture_gdp.rda
+
+Contains 2021 prefecture GDP per capita values for examples. Values are based
+on OECD regional GDP per-capita figures as tabulated on Wikipedia.
+
+Source page:
+https://en.wikipedia.org/wiki/List_of_Japanese_prefectures_by_GDP_per_capita
+
+
+data/jp_us_military_bases.rda
+
+Contains selected U.S. military installation coordinates and approximate public
+personnel figures for examples. Row-level source URLs are stored in the
+source_url column. The data are intended for examples and are not official
+personnel accounting.
